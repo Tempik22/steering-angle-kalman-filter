@@ -162,7 +162,7 @@ def main():
     plt.ylabel("Angle (degrees)")
     plt.grid(alpha=0.25)
     plt.legend()
-    plt.title("Steering angle — synthetic example" if args.demo else "Steering angle after Kalman filter")
+    plt.title("Steering angle - synthetic example" if args.demo else "Steering angle after Kalman filter")
     if args.output:
         args.output.parent.mkdir(parents=True, exist_ok=True)
         plt.savefig(args.output, dpi=150)
